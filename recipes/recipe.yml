@@ -23,6 +23,7 @@ modules:
       copr:
         - atim/starship
         - duxlabs/dms-git
+        - peterwu/rendezvous
     install:
       packages:
         # drivers
@@ -44,7 +45,6 @@ modules:
         - dux-edit-git
         - dux-files-git
         - dux-greeter-git
-        - dux-icons
         - dux-search
 
         # compositor and wayland tools
@@ -54,6 +54,11 @@ modules:
         - playerctl
         - grim
         - slurp
+
+        # themes
+        - adw-gtk3-theme
+        - dux-icons
+        - bibata-cursor-theme
 
         # gnome
         - gnome-shell-extension-appindicator
