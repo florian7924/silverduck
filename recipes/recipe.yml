@@ -22,6 +22,7 @@ modules:
       nonfree: rpmfusion
       copr:
         - atim/starship
+        - duxlabs/dms-git
     install:
       packages:
         # drivers
@@ -36,6 +37,15 @@ modules:
         - starship
         - tmux
         - vim
+
+        # Dux
+        - dms
+        - dux-calendar-git
+        - dux-edit-git
+        - dux-files-git
+        - dux-greeter-git
+        - dux-icons
+        - dux-search
     remove:
       packages:
         - firefox
