@@ -24,8 +24,18 @@ modules:
         - atim/starship
     install:
       packages:
-        - starship
+        # drivers
         - intel-media-driver
+
+        # command line tools
+        - btop
+        - direnv
+        - distrobox
+        - screen
+        - sshfs
+        - starship
+        - tmux
+        - vim
     remove:
       packages:
         - firefox
