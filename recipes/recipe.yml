@@ -58,7 +58,7 @@ modules:
         # themes
         - adw-gtk3-theme
         - dux-icons
-        - bibata-cursor-theme
+        - bibata-cursor-themes
 
         # gnome
         - gnome-shell-extension-appindicator
