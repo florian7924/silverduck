@@ -40,4 +40,4 @@ jobs:
 
           maximize_build_space: true
 
-          build-chunked-oci: true
+          build_chunked_oci: true
