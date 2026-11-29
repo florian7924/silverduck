@@ -46,6 +46,14 @@ modules:
         - dux-greeter-git
         - dux-icons
         - dux-search
+
+        # compositor and wayland tools
+        - niri
+        - wl-mirror
+        - brightnessctl
+        - playerctl
+        - grim
+        - slurp
     remove:
       packages:
         - firefox
